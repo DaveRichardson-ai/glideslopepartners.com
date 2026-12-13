@@ -20,31 +20,31 @@
     "verify": "npm run check && npm run build && npm run validate && npm run test:unit && npm run test:e2e"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.8",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "@fontsource-variable/inter": "^5.3.0",
-    "@fontsource-variable/inter-tight": "^5.3.0",
-    "@fontsource/ibm-plex-mono": "^5.3.0",
-    "astro": "^7.4.11",
-    "sharp": "^0.35.5"
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/inter-tight": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "astro": "^7.5.0",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@axe-core/playwright": "^4.14.0",
-    "@cloudflare/workers-types": "^5.20261112.1",
-    "@fontsource/inter-tight": "^5.3.0",
-    "@lhci/cli": "^0.16.1",
-    "@playwright/test": "^1.65.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@cloudflare/workers-types": "^5.20261209.1",
+    "@fontsource/inter-tight": "^5.3.1",
+    "@lhci/cli": "^0.17.0",
+    "@playwright/test": "^1.65.2",
     "@resvg/resvg-js": "^2.6.2",
-    "html-validate": "^11.21.0",
+    "html-validate": "^11.28.0",
     "mimetext": "^3.0.28",
-    "nodemailer": "^10.5.0",
+    "nodemailer": "^10.6.6",
     "pa11y-ci": "^5.0.0",
-    "satori": "^0.63.2",
+    "satori": "^0.64.3",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.0",
-    "wrangler": "^4.161.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
   },
   "overrides": {
     "basic-ftp": "^6.2.6"
